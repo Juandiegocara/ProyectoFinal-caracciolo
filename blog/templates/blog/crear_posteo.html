@@ -1,0 +1,12 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}Crear Posteo{% endblock %}
+
+{% block content %}
+    <h2>Crear Posteo</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Guardar</button>
+    </form>
+{% endblock %}

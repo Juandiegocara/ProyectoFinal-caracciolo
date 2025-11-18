@@ -1,0 +1,8 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}{{ object.titulo }}{% endblock %}
+
+{% block content %}
+    <h2>{{ object.titulo }}</h2>
+    <p>{{ object.contenido }}</p>
+{% endblock %}

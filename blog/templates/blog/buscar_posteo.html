@@ -1,0 +1,12 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}Buscar Posteo{% endblock %}
+
+{% block content %}
+    <h2>Buscar por Título</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Buscar</button>
+    </form>
+{% endblock %}
