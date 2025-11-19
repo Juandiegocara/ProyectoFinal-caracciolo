@@ -18,3 +18,4 @@ Proyecto Django para entrega: Blog con modelos, forms, búsqueda y login.
 6. Login en /accounts/login/, crea en /crear_autor/, busca en /buscar_posteo/.
 
 Notas: Usa el admin en /admin/ para ver datos. clave 123456
+Nota: Proyecto terminado
